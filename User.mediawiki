@@ -1,5 +1,5 @@
 ==register==
- curl -d 'em=addsaa@bbb&pwd=123&n=name123&vn=clientversion&vts=clienttimestamp' http://localhost:3333/users/login
+ curl -d 'em=addsaa@bbb&pwd=123&n=name123' http://localhost:3333/users/login
 param
  em：email
  pwd：password （recommended by md5(32bits lower cases））
