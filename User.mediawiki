@@ -1,4 +1,25 @@
-==1==
-as
-==2==
-fd
+==register==
+ curl -d 'em=addsaa@bbb&pwd=123&n=name123&vn=clientversion&vts=clienttimestamp' http://localhost:3333/users/login
+param
+ em：email
+ pwd：password （recommended by md5(32bits lower cases））
+ n：display name
+result：
+ {"_id":110001,"name":"name123","resourse":{},"lastlogin":1487661207556,"score":0,"diamond":0,"r":0,"s":987743488}
+ _id：user id (one user has a unique _id)
+ name : user display name
+ resourse: user resourse (a json format
+ lastlogin: timestamp,by ms
+ score:user score(my be used in rank
+ diamond:user diamond
+ r:0(0 is everything is ok,is the result is not 0,something is error)
+ s:user session,will be user in the next request
+==login==
+ curl -d 'em=advdsaa@bbb&pwd=123' http://124.65.37.154:3333/users/login
+param:
+ em:email
+ pwd:password
+result:
+ {r:119} password does not match email
+ {"_id":110001,"name":"name123","resourse":{},"lastlogin":1487661207556,"score":0,"diamond":0,"r":0,"s":987743488}
+ detail in above
