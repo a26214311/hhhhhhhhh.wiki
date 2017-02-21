@@ -15,7 +15,7 @@ result：
  r:0(0 is everything is ok,is the result is not 0,something is error)
  s:user session,will be user in the next request
 ==login==
- curl -d 'em=advdsaa@bbb&pwd=123' http://124.65.37.154:3333/users/login
+ curl -d 'em=advdsaa@bbb&pwd=123' http://localhost:3333/users/login
 param:
  em:email
  pwd:password
