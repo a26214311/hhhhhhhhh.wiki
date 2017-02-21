@@ -9,6 +9,7 @@ param
  n：display name
 result：
   {r:119} the email and userd，and your provide a wrong password
+
  {"_id":110001,"name":"name123","resourse":{},"lastlogin":1487661207556,"score":0,"diamond":0,"r":0,"s":987743488}
  _id：user id (one user has a unique _id)
  name : user display name
