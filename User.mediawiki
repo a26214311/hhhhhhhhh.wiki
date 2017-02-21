@@ -1,3 +1,6 @@
+==instructions==
+ recommended each request add the following params
+ vn=clientversion&vts=clienttimestamp
 ==register==
  curl -d 'em=addsaa@bbb&pwd=123&n=name123' http://localhost:3333/users/login
 param
