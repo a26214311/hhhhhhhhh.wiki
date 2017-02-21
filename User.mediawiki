@@ -2,12 +2,13 @@
  recommended each request add the following params
  vn=clientversion&vts=clienttimestamp
 ==register==
- curl -d 'em=addsaa@bbb&pwd=123&n=name123' http://localhost:3333/users/login
+ curl -d 'em=addsaa@bbb&pwd=123&n=name123' http://localhost:3333/users/register
 param
  em：email
  pwd：password （recommended by md5(32bits lower cases））
  n：display name
 result：
+  {r:119} the email and userd，and your provide a wrong password
  {"_id":110001,"name":"name123","resourse":{},"lastlogin":1487661207556,"score":0,"diamond":0,"r":0,"s":987743488}
  _id：user id (one user has a unique _id)
  name : user display name
